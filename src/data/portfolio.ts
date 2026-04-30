@@ -73,6 +73,13 @@ export interface Education {
   description: string;
 }
 
+
+export interface Skill {
+  category: string;
+  skills: string[];
+  level: number; 
+}
+
 export const educationData: Education[] = [
   {
     school: 'Universidad Central de Colombia',
